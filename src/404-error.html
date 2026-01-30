@@ -1,0 +1,29 @@
+<section class='not-found'>
+	<div class="container">
+		<div class="not-found__row d-f jc-sb ai-c">
+			<div class="not-found__column">
+				<h2 class="title">Opps! You`re lost.</h2>
+				<p>The page you are looking for was not found.</p>
+				<a href="/" class='button button--primary'>back to Home</a>
+			</div>
+			<div class="not-found__column">
+				<div class="not-found__column-img">
+					<img src="./assets/images/404.webp" alt="404" width="1000" height="1000" loading="lazy">
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<script>
+	const currentPath = window.location.pathname
+
+	const popupError = document.querySelector('.popup-error')
+
+	popupError.style.opacity = 1
+	popupError.style.zIndex = 5
+
+	setTimeout(() => {
+		closePopup(popupError)
+	}, 2000)
+</script>
